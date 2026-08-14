@@ -11,7 +11,7 @@ Each gitlink pins an exact upstream commit. Pinning prevents silent movement but
 ## Clone
 
 ```shell
-git clone --recurse-submodules https://github.com/julia-buechler/ai-skills.git
+git clone --recurse-submodules
 ```
 
 For an existing clone:
@@ -46,8 +46,6 @@ Trust and exposure are separate:
 - **Moderate is the minimum native exposure.** A static `SKILL.md` is executable model policy and can still redirect tool use or inject instructions.
 - **No repository below is approved for whole-repository native use.** Ratings are intake triage at the pinned commits, not a security audit.
 - GitHub stars are discovery signals only. They are not trust evidence.
-
-A targeted structural and injection-indicator review was performed on 2026-08-14. Common override phrases found in three repositories were defensive examples or tests, not apparent malicious directives. This is weak negative evidence and does not eliminate semantic prompt injection, compromised dependencies, unsafe commands, or future upstream changes.
 
 ### Disposition
 
