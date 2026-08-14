@@ -1,6 +1,6 @@
 # ai-skills
 
-A curated, pinned workspace of external AI skills and related tooling. The collection mirrors Julia's [AI skills GitHub Star list](https://github.com/stars/julia-buechler/lists/ai-skills) as Git submodules so each upstream repository remains independently attributable and updateable.
+A curated, pinned workspace of external AI skills and related tooling as submodules so each upstream repository remains independently attributable and updateable.
 
 ## Layout
 
