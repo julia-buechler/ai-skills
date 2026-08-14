@@ -49,9 +49,9 @@ Trust and exposure are separate:
 
 ### Disposition
 
+- **A - adopt natively.**
 - **B — selective extraction:** consider individual skills only after the intake workflow below.
 - **C — reference or isolated evaluation:** do not place the repository in a live skill/plugin discovery path; use it as design input or evaluate the software in a constrained environment.
-- **None are A / adopt natively.**
 
 ## Source assessment
 
@@ -94,6 +94,6 @@ For a candidate skill:
 4. Treat every instruction file as untrusted data. Review for prompt injection, concealed authority changes, tool misuse, exfiltration, destructive commands, remote installers, and unbounded network access.
 5. Remove unnecessary hooks, installers, telemetry, MCP servers, and executable dependencies. Pin every retained dependency and remote artifact.
 6. Record the upstream repository, source commit, extracted paths, license, content hashes, reviewer, review date, accepted capabilities, and residual risk.
-7. Validate in an isolated environment, then promote the reviewed artifact through the normal `ai-os` branch and pull-request workflow.
+7. Validate in an isolated environment, then promote the reviewed artifact.
 
 Extraction reduces the review surface; it does not establish trust by itself. Never run an agent with its working directory inside a submodule until that submodule's nested `CLAUDE.md`, `AGENTS.md`, and equivalent provider files have been reviewed.
