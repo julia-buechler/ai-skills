@@ -83,6 +83,10 @@ Trust and exposure are separate:
 | 2026-08-14 | [trailofbits/skills](https://github.com/trailofbits/skills) | **High** — official Trail of Bits repository, GitHub-verified reviewed revision, explicit license | **Very high** — 78 skills, 157 scripts, hooks, MCP material, external security tools, and high-authority audit workflows | **B** — extract selected skills and separately vet tools |
 | 2026-08-14 | [trailofbits/skills-curated](https://github.com/trailofbits/skills-curated) | **High** for curator provenance; **mixed** for bundled third parties — GitHub-verified reviewed revision and intake scanner | **Very high** — third-party marketplace with 31 skills, 48 scripts, deployment/research integrations, and many native configs | **C** — assess each upstream plugin independently |
 
+## Checking the catalog
+
+`python3 check.py` (standard library only) verifies that every `.gitmodules` entry has a pinned commit and exactly one assessment row with a disposition, and that no row lacks a submodule. For each extraction, copy `intake/TEMPLATE.md` to `intake/<owner>__<repository>__<skill>.md`; the checker rejects records with empty required fields. CI runs it on pull requests.
+
 ## Extraction intake
 
 Keep every submodule outside live Claude, Codex, Gemini, Cursor, and MCP discovery paths. Do not install a marketplace or point an agent at a submodule root.
