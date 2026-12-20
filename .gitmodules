@@ -94,3 +94,19 @@
 	path = sources/trailofbits/skills-curated
 	url = https://github.com/trailofbits/skills-curated.git
 	branch = main
+[submodule "sources/affaan-m/everything-claude-code"]
+	path = sources/affaan-m/everything-claude-code
+	url = https://github.com/affaan-m/everything-claude-code.git
+	branch = main
+[submodule "sources/microsoft/skills"]
+	path = sources/microsoft/skills
+	url = https://github.com/microsoft/skills.git
+	branch = main
+[submodule "sources/github/spec-kit"]
+	path = sources/github/spec-kit
+	url = https://github.com/github/spec-kit.git
+	branch = main
+[submodule "sources/bmad-code-org/BMAD-METHOD"]
+	path = sources/bmad-code-org/BMAD-METHOD
+	url = https://github.com/bmad-code-org/BMAD-METHOD.git
+	branch = main
